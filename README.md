@@ -1,6 +1,6 @@
 # Exercícios de TypeScript
 
-[Abrir projeto na Netlify](https://helpful-kitsune-73a84a.netlify.app/)
+[Abrir projeto na Netlify](https://exercicio-typescript.netlify.app/)
 
 Três práticas executáveis do Programa Trilhas. A primeira usa o tipo Pessoa e calcula um ano de nascimento aproximado. A segunda usa tipos derivados de Livro e uma função genérica. A terceira simula um saque e calcula a área de um círculo com classes.
 
